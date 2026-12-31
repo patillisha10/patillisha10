@@ -1,5 +1,101 @@
-## Hi there 👋
+ Hi, I'm Lisha Patil
 
+☁️ Cloud Computing | DevOps | AI & Data Science
+
+Welcome to my GitHub profile! I'm an engineering student passionate about Cloud Computing, DevOps, and Artificial Intelligence. I enjoy learning new technologies and building practical projects.
+
+🚀 About Me
+
+🎓 Engineering Student – AI & Data Science
+
+☁️ Interested in Cloud Computing and Cloud Engineering
+
+💻 Learning AWS and DevOps technologies
+
+🐍 Programming with Python
+
+🌱 Currently exploring Linux, Git and Cloud Infrastructure
+
+🎯 Goal: Become a Cloud Engineer
+
+## 🛠️ Technical Skills
+
+### Programming Language
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="55" />
+\</p>
+
+### Cloud Computing
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="55" /> \</p>
+
+### Database
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="55" />
+\</p>
+
+### Tools & Operating Systems
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode](https://skillicons.dev/icons?i=linux,git,github,vscode)" height="55" />
+\</p>
+
+📂 My Projects
+
+1. Rock and Mine Prediction System
+
+Machine Learning project using Python.
+
+Predicts whether an object is a rock or a mine using sonar data.
+
+2. Canteen Automation System
+
+Developed using Python, HTML and CSS.
+
+Designed to simplify canteen management.
+
+3. Cloud Computing Projects
+
+Practising AWS services.
+
+Working with EC2, Linux and web application deployment.
+
+## 📚 Currently Learning
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="30" /> AWS Cloud Services \</p>
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" height="30" /> Linux Administration \</p>
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker](https://skillicons.dev/icons?i=docker)" height="30" /> Docker \</p>
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=kubernetes](https://skillicons.dev/icons?i=kubernetes)" height="30" /> Kubernetes \</p>
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="30" /> Git & GitHub \</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=bash](https://skillicons.dev/icons?i=bash)" height="30" /> Shell Scripting
+\</p>
+
+## 🤝 Connect With Me
+
+\<p align="left">
+
+\<a href="[https://linkedin.com/in/lisha-patil-380b96441](https://linkedin.com/in/lisha-patil-380b96441)">
+\<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />
+\</a>
+
+\<a href="[https://github.com/patillisha10](https://github.com/patillisha10)">
+\<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" />
+\</a>
+
+\<a href="mailto\:patillisha10\@gmail.com"> \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="40" /> \</a>
+
+\</p>
+
+💬 Feel free to connect with me for technology discussions, collaboration and learning opportunities!
+⭐ Thanks for visiting my profile!
 <!--
 **patillisha10/patillisha10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
