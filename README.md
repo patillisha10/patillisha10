@@ -86,10 +86,11 @@ Working with EC2, Linux and web application deployment.
 </p>
 
 
-
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://linkedin.com/in/lisha-patil-380b96441](https://linkedin.com/in/lisha-patil-380b96441)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg)" width="65" height="65" alt="LinkedIn"/>   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="mailto\:patillisha10\@gmail.com">     \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="65" height="65" alt="Gmail"/>   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://github.com/patillisha10](https://github.com/patillisha10)">     \<img src="[https://cdn.simpleicons.org/github/ffffff](https://cdn.simpleicons.org/github/ffffff)" width="65" height="65" alt="GitHub"/>   \</a> \</p>
+- **LinkedIn:** https://linkedin.com/in/lisha-patil-380b96441
+- **Email:** patillisha10@gmail.com
+- **GitHub:** https://github.com/patillisha10
 
 
 
