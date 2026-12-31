@@ -85,21 +85,13 @@ Working with EC2, Linux and web application deployment.
   <img src="https://skillicons.dev/icons?i=bash" height="25" /> &nbsp; Shell Scripting
 </p>
 
+
+
 ## 🤝 Connect With Me
 
-\<p align="left">
+\<p align="left">   \<a href="[https://linkedin.com/in/lisha-patil-380b96441](https://linkedin.com/in/lisha-patil-380b96441)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="60" />   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:patillisha10\@gmail.com">     \<img src="[https://img.icons8.com/color/96/gmail-new.png](https://img.icons8.com/color/96/gmail-new.png)" height="60" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://github.com/patillisha10](https://github.com/patillisha10)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="60" />   \</a> \</p>
 
-\<a href="[https://linkedin.com/in/lisha-patil-380b96441](https://linkedin.com/in/lisha-patil-380b96441)">
-\<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />
-\</a>
-
-\<a href="[https://github.com/patillisha10](https://github.com/patillisha10)">
-\<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" />
-\</a>
-
-\<a href="mailto\:patillisha10\@gmail.com"> \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="40" /> \</a>
-
-\</p>
+**Let's connect and share knowledge!**
 
 💬 Feel free to connect with me for technology discussions, collaboration and learning opportunities!
 ⭐ Thanks for visiting my profile!
