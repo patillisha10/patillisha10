@@ -20,25 +20,40 @@ Welcome to my GitHub profile! I'm an engineering student passionate about Cloud 
 
 ## 🛠️ Technical Skills
 
-**Programming Language**
+### Programming Language
 
 \<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="50" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="30" /> \&nbsp; Python
 \</p>
 
-**Cloud Computing**
+### Cloud Computing
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="50" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="30" /> \&nbsp; Amazon Web Services (AWS) \</p>
 
-**Database**
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="50" /> \</p>
-
-**Tools & Operating Systems**
+### Database
 
 \<p align="left">
-\<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode](https://skillicons.dev/icons?i=linux,git,github,vscode)" height="50" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="30" /> \&nbsp; MySQL
 \</p>
+
+### Tools & Operating Systems
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" height="30" /> \&nbsp; Linux
+\</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="30" /> \&nbsp; Git
+\</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="30" /> \&nbsp; GitHub
+\</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" height="30" /> \&nbsp; Visual Studio Code
+\</p>
+
 
 
 📂 My Projects
