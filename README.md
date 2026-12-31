@@ -20,27 +20,26 @@ Welcome to my GitHub profile! I'm an engineering student passionate about Cloud 
 
 ## 🛠️ Technical Skills
 
-### Programming Language
+**Programming Language**
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="55" />
+\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="50" />
 \</p>
 
-### Cloud Computing
+**Cloud Computing**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="55" /> \</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="50" /> \</p>
 
-### Database
+**Database**
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="50" /> \</p>
+
+**Tools & Operating Systems**
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="55" />
+\<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode](https://skillicons.dev/icons?i=linux,git,github,vscode)" height="50" />
 \</p>
 
-### Tools & Operating Systems
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode](https://skillicons.dev/icons?i=linux,git,github,vscode)" height="55" />
-\</p>
 
 📂 My Projects
 
@@ -62,21 +61,32 @@ Practising AWS services.
 
 Working with EC2, Linux and web application deployment.
 
+
 ## 📚 Currently Learning
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="30" /> AWS Cloud Services \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws" height="25" /> &nbsp; AWS Cloud Services
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" height="30" /> Linux Administration \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux" height="25" /> &nbsp; Linux Administration
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker](https://skillicons.dev/icons?i=docker)" height="30" /> Docker \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker" height="25" /> &nbsp; Docker
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=kubernetes](https://skillicons.dev/icons?i=kubernetes)" height="30" /> Kubernetes \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kubernetes" height="25" /> &nbsp; Kubernetes
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="30" /> Git & GitHub \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" height="25" /> &nbsp; Git & GitHub
+</p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=bash](https://skillicons.dev/icons?i=bash)" height="30" /> Shell Scripting
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=bash" height="25" /> &nbsp; Shell Scripting
+</p>
 
 ## 🤝 Connect With Me
 
