@@ -89,11 +89,10 @@ Working with EC2, Linux and web application deployment.
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://linkedin.com/in/lisha-patil-380b96441](https://linkedin.com/in/lisha-patil-380b96441)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="60" />   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:patillisha10\@gmail.com">     \<img src="[https://img.icons8.com/color/96/gmail-new.png](https://img.icons8.com/color/96/gmail-new.png)" height="60" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://github.com/patillisha10](https://github.com/patillisha10)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="60" />   \</a> \</p>
+\<p align="left">   \<a href="[https://linkedin.com/in/lisha-patil-380b96441](https://linkedin.com/in/lisha-patil-380b96441)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg)" width="65" height="65" alt="LinkedIn"/>   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="mailto\:patillisha10\@gmail.com">     \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="65" height="65" alt="Gmail"/>   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://github.com/patillisha10](https://github.com/patillisha10)">     \<img src="[https://cdn.simpleicons.org/github/ffffff](https://cdn.simpleicons.org/github/ffffff)" width="65" height="65" alt="GitHub"/>   \</a> \</p>
 
-**Let's connect and share knowledge!**
 
-💬 Feel free to connect with me for technology discussions, collaboration and learning opportunities!
+
 ⭐ Thanks for visiting my profile!
 <!--
 **patillisha10/patillisha10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
