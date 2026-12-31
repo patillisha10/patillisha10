@@ -20,26 +20,22 @@ Welcome to my GitHub profile! I'm an engineering student passionate about Cloud 
 
 
 
-## 🛠️ Technical Skills
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="25" /> \&nbsp; Python
-\</p>
+## 🚀 TECHNICAL SKILLS
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="25" /> \&nbsp; AWS Cloud Computing \</p>
+🔹 🐍 **PYTHON**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="25" /> \&nbsp; MySQL \</p>
+🔹 ☁️ **AWS CLOUD COMPUTING**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" height="25" /> \&nbsp; Linux \</p>
+🔹 🗄️ **MYSQL**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="25" /> \&nbsp; Git \</p>
+🔹 🐧 **LINUX**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="25" /> \&nbsp; GitHub \</p>
+🔹 🌳 **GIT**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" height="25" /> \&nbsp; VS Code
-\</p>
+🔹 🐙 **GITHUB**
 
+🔹 💻 **VS CODE**
 
 
 📂 My Projects
