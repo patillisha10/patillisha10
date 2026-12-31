@@ -18,40 +18,26 @@ Welcome to my GitHub profile! I'm an engineering student passionate about Cloud 
 
 🎯 Goal: Become a Cloud Engineer
 
+
+
 ## 🛠️ Technical Skills
 
-### Programming Language
-
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="30" /> \&nbsp; Python
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="25" /> \&nbsp; Python
 \</p>
 
-### Cloud Computing
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="25" /> \&nbsp; AWS Cloud Computing \</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" height="30" /> \&nbsp; Amazon Web Services (AWS) \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="25" /> \&nbsp; MySQL \</p>
 
-### Database
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" height="25" /> \&nbsp; Linux \</p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="30" /> \&nbsp; MySQL
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="25" /> \&nbsp; Git \</p>
 
-### Tools & Operating Systems
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="25" /> \&nbsp; GitHub \</p>
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" height="30" /> \&nbsp; Linux
-\</p>
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="30" /> \&nbsp; Git
-\</p>
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="30" /> \&nbsp; GitHub
-\</p>
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" height="30" /> \&nbsp; Visual Studio Code
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" height="25" /> \&nbsp; VS Code
 \</p>
 
 
